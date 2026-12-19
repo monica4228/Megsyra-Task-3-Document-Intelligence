@@ -1,0 +1,15 @@
+
+# API keys and secrets
+.env
+backend/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated output files
+output/
+
+# Virtual environments
+venv/
+.venv/
